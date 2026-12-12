@@ -20576,8 +20576,55 @@
     }
    },
    "t": "2026-12-11T17:00:00Z"
+  },
+  {
+   "pools": {
+    "7t477j7S8SDcdg1pzCSvjRjYK3nPc14FmrbzPYTjfHYs": {
+     "liq": 10101.16,
+     "px": 0.01779,
+     "v1": 0.0,
+     "v24": 716.42
+    },
+    "BTccxxTFi7a9xJTE1exKn38Jgie35s6gNeRxd8DM61Rc": {
+     "liq": 506525.46,
+     "px": 0.0171,
+     "v1": 3308.51,
+     "v24": 78446.38
+    },
+    "CZt61djgJ6ggjA1aCfYskFViBQxcprA9HT3nE7PZdE1X": {
+     "liq": 3493.53,
+     "px": 0.01729,
+     "v1": 3.14,
+     "v24": 1648.57
+    },
+    "GVJ3uPdWMQto2NeC3KPcxGGZAUDGgxTWYQ519b7YKAyy": {
+     "liq": 4155.54,
+     "px": 0.01655,
+     "v1": 9.24,
+     "v24": 247.07
+    },
+    "GuPbekwP9MqB23CghhiMQZTaigPdUJooovo1neCErhM8": {
+     "liq": 223060.28,
+     "px": 0.01655,
+     "v1": 1656.18,
+     "v24": 73243.8
+    },
+    "HXMUEuh1h9NvZodH9yRVwv2PRegC9w3kw8biM9pxFzXH": {
+     "liq": 19172.64,
+     "px": 0.0002264,
+     "v1": 1.25,
+     "v24": 1049.32
+    },
+    "J6nHiirmZrDS6XRH6uWXHiNYeKyT5zMfkjHXa4GC4vAj": {
+     "liq": 705.39,
+     "px": 0.01688,
+     "v1": 0.0,
+     "v24": 97.79
+    }
+   },
+   "t": "2026-12-12T09:00:00Z"
   }
  ],
  "threshold": 900000,
- "updated": "2026-12-11T17:00:00Z"
+ "updated": "2026-12-12T09:00:00Z"
 }
